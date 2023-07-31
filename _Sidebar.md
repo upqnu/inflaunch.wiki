@@ -23,3 +23,15 @@
    </ul>
   </details>
  </ul>
+ <ul>
+  <details>
+   <summary>3주차</summary>
+   <ul>
+    <li><a href="23.07.31.Mon">23.07.31.Mon</a></li>
+    <li><a href="23.08.01.Tue">23.08.01.Tue</a></li>
+    <li><a href="23.08.02.Wed">23.08.02.Wed</a></li>
+    <li><a href="23.08.03.Thu">23.08.03.Thu</a></li>
+    <li><a href="23.08.04.Fri">23.08.04.Fri</a></li>
+   </ul>
+  </details>
+ </ul>
